@@ -240,3 +240,63 @@ body {
   overflow: hidden;
   clip: rect(0, 0, 0, 0);
 }
+
+/* Responsive */
+
+/* Tablet en kleinere schermen */
+@media (max-width: 900px){
+  .contact-title{
+    font-size: 52px;
+}
+
+.title-decoratie{
+  width: 140px;
+}
+
+.footer-icons{
+  gap: 32px;
+  padding-right: 0;
+}
+}
+
+/* Mobiel en smalle schermen */
+@media (max-width: 768px){
+  .top-header,
+  .bottom-footer{
+    flex-direction: column;
+    align-items: flex-start; /* Items worden bovenaan uitgelijnd en rekken niet automatisch uit naar de volle hoogte/breedte van de container. */
+  }
+
+  .contact-heading-row{
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+
+  .contact-title{
+    font-size: 44px;
+  }
+
+  .title-decoratie{
+    width: 110px;
+  }
+
+  .formulier-kaart{
+    padding: 24px 20px;
+  }
+
+  #contact-form input,
+  #contact-from textarea,
+  .send-btn{
+    font-size: 16px; /* Voorkomt autmomatisch inzoomen op iOS */
+  }
+
+  .footer-icons{
+    gap: 24px;
+    flex-wrap: wrap; /* Als er niet genoeg ruimte meer is op een regel, vallen de volgende items netjes door naar een nieuwe regel eronder. */
+  }
+
+  .footer-icon{
+    height: 38px;
+  }
+}
