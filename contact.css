@@ -1,0 +1,302 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh; /* min 100% van de schermhoogte */
+  display: flex;
+  flex-direction: column;
+  background-color: #262626;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+}
+
+.top-header {
+  background-color: #222526;
+  padding: 8px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 10px solid transparent;
+  border-image: linear-gradient( /* een kleurverloop als rand in plaats van een kleur */
+    90deg, /*richting van het verloop */
+    rgba(92, 87, 87, 0.64) 45%,  /* 0.64 is voor transparantie */
+    rgba(194, 184, 184, 0.64) 100%
+  ) 1;
+}
+
+.brand-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.silverfang-logo {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+
+.gamecraft-brand,
+.footer-brand {
+  font-family: 'Gill Sans Ultra Bold', 'Gill Sans', 'Arial Black', sans-serif;
+  font-weight: 900;
+  font-size: 22px;
+  color: #ffffff;
+  line-height: 1.1;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.nav-btn {
+  text-decoration: none;
+  background-color: #2C3B40;
+  color: #ffffff;
+  font-family: 'Griffy', cursive;
+  font-weight: 400;
+  font-size: 18px;
+  padding: 5px 18px;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: filter 0.15s ease; /*De kleur bij een hover-effect op een knop. ease staat voor de snelheidscurve */
+}
+
+.nav-btn:hover {
+  filter: brightness(1.15);
+}
+
+.nav-btn.active {
+  background-color: #457D90;
+  color: #ffffff;
+}
+
+.contact-stage {
+  flex: 1;
+  background: url('../images/pixel-landscape.png') center center / cover no-repeat;
+  padding: 18px 16px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-heading-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+
+.contact-title {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 64px;
+  line-height: 1.05;
+  color: #CDA755;
+  -webkit-text-stroke: 1px #271800; /* Geeft letters een randje in donkerder kleur en 1px dik */
+  paint-order: stroke fill; /*de browser tekent eerst de rand en daarbovenop de gewone tekstkleur */
+  filter: drop-shadow(0px 4px 4px rgba(56, 40, 23, 0.25));
+  /* filter: drop-shadow voegt een zachhte slagschaduw toe rond de vorm en rand van de tekst.
+  0px: geen verschuiving naar links of rechts.
+  4px: schaduw schuift 4px omlaag.
+  4px: vervaging (blur) van de schaduw.
+  rgba(56, 40, 23, 0.25): donkerbruine kleur met 25% transparantie.
+  */
+}
+
+.title-decoratie {
+  width: 190px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.formulier-kaart {
+  width: 100%;
+  max-width: 460px;
+  background: url('../images/oud-papier.png') center center / 100% 100% no-repeat;
+  padding: 32px 36px 28px;
+}
+
+#contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#contact-form input,
+#contact-form textarea {
+  width: 100%;
+  background-color: #364231;
+  border: 2px solid #8c6a36;
+  padding: 8px 12px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #BFBFBF;
+}
+
+#contact-form input::placeholder,
+#contact-form textarea::placeholder {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #BFBFBF;
+  opacity: 1;
+}
+
+#contact-form textarea {
+  resize: vertical; /* laat de bezoeker het tekstvak alleen verticaal groter of kleiner te trekken */
+  min-height: 125px;
+}
+
+.send-btn {
+  align-self: center;
+  margin-top: 4px;
+  background-color: #364231;
+  color: #E3B352;
+  border: 2px solid #8c6a36;
+  padding: 7px 20px;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.send-btn:hover {
+  filter: brightness(1.12);
+}
+
+#bevestiging {
+  margin-top: 10px;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: #1f2a1a;
+}
+
+#bevestiging.melding-fout {
+  color: #8b1e1e;
+}
+
+.bottom-footer {
+  background-color: #181a1b;
+  padding: 12px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 10px solid transparent;
+  border-image: linear-gradient(
+    90deg,
+    rgba(92, 87, 87, 0.64) 45%,
+    rgba(194, 184, 184, 0.64) 100%
+  ) 1;
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.footer-copyright {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  color: #ffffff;
+}
+
+.footer-icons {
+  display: flex;
+  align-items: center;
+  gap: 56px;
+  padding-right: 16px;
+}
+
+.footer-icon {
+  height: 48px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+/* Responsive */
+
+/* Tablet en kleinere schermen */
+@media (max-width: 900px){
+  .contact-title{
+    font-size: 52px;
+}
+
+.title-decoratie{
+  width: 140px;
+}
+
+.footer-icons{
+  gap: 32px;
+  padding-right: 0;
+}
+}
+
+/* Mobiel en smalle schermen */
+@media (max-width: 768px){
+  .top-header,
+  .bottom-footer{
+    flex-direction: column;
+    align-items: flex-start; /* Items worden bovenaan uitgelijnd en rekken niet automatisch uit naar de volle hoogte/breedte van de container. */
+  }
+
+  .contact-heading-row{
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+
+  .contact-title{
+    font-size: 44px;
+  }
+
+  .title-decoratie{
+    width: 110px;
+  }
+
+  .formulier-kaart{
+    padding: 24px 20px;
+  }
+
+  #contact-form input,
+  #contact-from textarea,
+  .send-btn{
+    font-size: 16px; /* Voorkomt autmomatisch inzoomen op iOS */
+  }
+
+  .footer-icons{
+    gap: 24px;
+    flex-wrap: wrap; /* Als er niet genoeg ruimte meer is op een regel, vallen de volgende items netjes door naar een nieuwe regel eronder. */
+  }
+
+  .footer-icon{
+    height: 38px;
+  }
+}
