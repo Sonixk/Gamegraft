@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Gamecraft | SilverFang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <!-- Een beveiligings-/toegangsinstelling bij het ophalen van bestanden van een ander domein -->
+  <link href="https://fonts.googleapis.com/css2?family=Griffy&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <header class="top-header">
+    <div class="brand-area">
+      <img src="SilverFang.png" alt="SilverFang logo" class="silverfang-logo">
+      <span class="gamecraft-brand">Gamecraft</span>
+    </div>
+
+    <nav class="main-nav">
+      <a href="about.html" class="nav-btn">About Us</a>
+      <a href="games.html" class="nav-btn">Our Games</a>
+      <a href="rules.html" class="nav-btn">Rules</a>
+      <a href="contact.html" class="nav-btn active">Contact</a>
+    </nav>
+  </header>
+
+  <main class="contact-stage"> <!-- Een class-naam die uit CSS komt die het hoofdgedeelte van de contactpagina vormgeeft -->
+    <div class="contact-heading-row">
+      <img src="images/arrow-right.png" alt="" class="title-decoratie">
+      <h1 class="contact-title">Contact</h1>
+      <img src="images/arrow-left.png" alt="" class="title-decoratie">
+    </div>
+
+    <section class="formulier-kaart"> <!-- Een class-naam uit CSS komt en is de kaartje waarin het formulier staat -->
+      <form id="contact-form">
+        <label for="naam" class="sr-only">Voor- en achternaam</label> <!-- sr staat voor screen-reader only -->
+        <input type="text" id="naam" name="name" placeholder="Voor- en achternaam" required>
+        <label for="email" class="sr-only">E-mailadres</label>
+        <input type="email" id="email" name="email" placeholder="E-mailadres" required>
+
+        <label for="bericht" class="sr-only">Bericht</label>
+        <textarea id="bericht" name="message" rows="6" placeholder="Typ hier je vraag of bericht" required></textarea>
+
+        <button type="submit" class="send-btn">Send Message</button>
+      </form>
+
+      <p id="bevestiging" role="status" aria-live="polite" hidden></p>
+    </section>
+  </main>
+
+  <footer class="bottom-footer">
+    <div class="footer-left">
+      <span class="footer-brand">Gamecraft</span>
+      <small class="footer-copyright">©copyright 2026</small>
+    </div>
+
+    <div class="footer-icons">
+      <img src="images/icon-1.png" alt="" class="footer-icon">
+      <img src="images/icon-2.png" alt="" class="footer-icon">
+      <img src="images/icon-3.png" alt="" class="footer-icon">
+      <img src="images/icon-4.png" alt="" class="footer-icon">
+    </div>
+  </footer>
+
+  <script src="contact.js"></script>
+</body>
+</html>     
